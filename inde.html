@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaveiro Willian Mix - Serviços Profissionais em Taguatinga</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1585771724684-38269d6639fd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .price-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .price-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .whatsapp-btn {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header/Navigation -->
+    <header class="bg-[#FFD700] text-black shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-key text-2xl"></i>
+                <h1 class="text-xl md:text-2xl font-bold">Chaveiro Willian Mix</h1>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#services" class="hover:text-[#00ff88] transition">Serviços</a>
+                <a href="#prices" class="hover:text-[#00ff88] transition">Preços</a>
+                <a href="#about" class="hover:text-[#00ff88] transition">Sobre</a>
+                <a href="#contact" class="hover:text-[#00ff88] transition">Contato</a>
+            </nav>
+            <button class="md:hidden text-xl" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-[#FFD700] py-2" id="mobile-menu">
+            <div class="container mx-auto px-4 flex flex-col space-y-3">
+                <a href="#services" class="hover:text-[#00ff88] transition">Serviços</a>
+                <a href="#prices" class="hover:text-[#00ff88] transition">Preços</a>
+                <a href="#about" class="hover:text-[#00ff88] transition">Sobre</a>
+                <a href="#contact" class="hover:text-[#00ff88] transition">Contato</a>
+            </div>
+        </div>
+
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative text-white py-20 md:py-32 bg-cover bg-center" 
+            style="background-image: url('static/img/3a704919-f788-445e-8fcc-e5d64046f5b5.png');">
+    
+    <!-- Camada de esmaecimento -->
+    <div class="absolute inset-0 bg-black opacity-50 z-0"></div>
+
+    <!-- Conteúdo da seção -->
+    <div class="container relative z-10 mx-auto px-4 text-center">
+        <h1 class="text-3xl md:text-5xl font-bold mb-4">Soluções em Chaveiro 24 Horas</h1>
+        <p class="text-xl md:text-2xl mb-8">Serviços de confiança, rápidos e profissionais em todo o DF e Santo Antônio do Descoberto - GO</p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+        <a href="https://wa.me/5561986221356" class="whatsapp-btn bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full inline-flex items-center justify-center transition">
+            <i class="fab fa-whatsapp text-2xl mr-2"></i> Chamar no WhatsApp
+        </a>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Nossos Serviços</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-100 rounded-lg p-6 shadow-md hover:shadow-lg transition">
+                    <div class="text-green-500 mb-4">
+                        <i class="fas fa-key text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Cópias de Chaves</h3>
+                    <p class="text-gray-600">Cópias precisas de todos os tipos de chaves, desde as mais simples até as mais complexas.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-gray-100 rounded-lg p-6 shadow-md hover:shadow-lg transition">
+                    <div class="text-green-500 mb-4">
+                        <i class="fas fa-car text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Chaves Automotivas</h3>
+                    <p class="text-gray-600">Cópias e codificação de chaves para veículos, incluindo chaves canivete.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-gray-100 rounded-lg p-6 shadow-md hover:shadow-lg transition">
+                    <div class="text-green-500 mb-4">
+                        <i class="fas fa-unlock-alt text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Abertura e Socorro</h3>
+                    <p class="text-gray-600">Serviço de abertura de portas e socorro emergencial 24 horas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prices Section -->
+    <section id="prices" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Nossos Preços</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Price 1 -->
+                <div class="price-card bg-white rounded-lg p-6 shadow-md text-center">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Chave Simples</h3>
+                    <div class="text-green-500 text-4xl font-bold mb-4">R$ 10,00</div>
+                    <p class="text-gray-600 mb-4">Cópia de chaves comuns para residências e comércios.</p>
+                    <a href="https://wa.me/5561986221356?text=Gostaria%20de%20fazer%20uma%20cópia%20de%20chave%20simples" class="bg-green-500 hover:bg-yellow-700 text-white font-bold py-2 px-4 rounded-full inline-block transition">
+                        Solicitar
+                    </a>
+                </div>
+                
+                <!-- Price 2 -->
+                <div class="price-card bg-white rounded-lg p-6 shadow-md text-center">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Chave Tetra</h3>
+                    <div class="text-green-500 text-4xl font-bold mb-4">R$ 25,00</div>
+                    <p class="text-gray-600 mb-4">Cópia de chaves de segurança reforçada.</p>
+                    <a href="https://wa.me/5561986221356?text=Gostaria%20de%20fazer%20uma%20cópia%20de%20chave%20tetra" class="bg-green-500 hover:bg-yellow-700 text-white font-bold py-2 px-4 rounded-full inline-block transition">
+                        Solicitar
+                    </a>
+                </div>
+                
+                <!-- Price 3 -->
+                <div class="price-card bg-white rounded-lg p-6 shadow-md text-center">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Chave Automotiva</h3>
+                    <div class="text-green-500 text-4xl font-bold mb-4">R$ 150,00+</div>
+                    <p class="text-gray-600 mb-4">Cópia de chaves para veículos, preço varia conforme modelo.</p>
+                    <a href="https://wa.me/5561986221356?text=Gostaria%20de%20fazer%20uma%20cópia%20de%20chave%20automotiva" class="bg-green-500 hover:bg-yellow-700 text-white font-bold py-2 px-4 rounded-full inline-block transition">
+                        Solicitar
+                    </a>
+                </div>
+                
+                <!-- Price 4 -->
+                <div class="price-card bg-white rounded-lg p-6 shadow-md text-center">
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Chave Canivete</h3>
+                    <div class="text-green-500 text-4xl font-bold mb-4">R$ 350,00+</div>
+                    <p class="text-gray-600 mb-4">Codificação de chave canivete para veículos.</p>
+                    <a href="https://wa.me/5561986221356?text=Gostaria%20de%20fazer%20uma%20chave%20canivete%20codificada" class="bg-green-500 hover:bg-yellow-700 text-white font-bold py-2 px-4 rounded-full inline-block transition">
+                        Solicitar
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-10 bg-white rounded-lg p-6 shadow-md max-w-2xl mx-auto">
+                <h3 class="text-xl font-bold mb-3 text-center text-gray-800">Serviço de Abertura</h3>
+                <div class="text-green-500 text-3xl font-bold mb-4 text-center">A partir de R$ 50,00</div>
+                <p class="text-gray-600 text-center">Serviço de abertura de portas e socorro emergencial 24 horas. O valor pode variar conforme a complexidade e horário.</p>
+                <br>
+                <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="https://wa.me/5561986221356" class="whatsapp-btn bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full inline-flex items-center justify-center transition">
+                    <i class="fab fa-whatsapp text-2xl mr-2"></i> Chamar no WhatsApp
+                </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Sobre Nós</h2>
+
+        <div class="flex flex-col md:flex-row md:items-start md:gap-10 gap-12">
+
+        <!-- Carrossel (coluna 1 em desktop, topo em mobile) -->
+        <div class="w-full md:w-1/2">
+            <div class="overflow-x-auto flex space-x-4 snap-x snap-mandatory scroll-smooth px-2">
+            
+            <!-- Slide 1 -->
+            <div class="snap-center flex-shrink-0 w-full h-[500px]">
+                <img src="static/img/eu chaveiro.png"
+                    alt="Chaveiro profissional"
+                    class="rounded-lg shadow-lg w-full h-full object-cover">
+            </div>
+            <!-- Slide 2 -->
+            <div class="snap-center flex-shrink-0 w-full h-[500px]">
+                <img src="static/img/eu 2.png"
+                    alt="Chaveiro profissional"
+                    class="rounded-lg shadow-lg w-full h-full object-cover">
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="snap-center flex-shrink-0 w-full h-[500px]">
+                <video controls class="rounded-lg shadow-lg w-full h-full object-cover">
+                <source src="static/video/propaganda2.mp4" type="video/mp4">
+                Seu navegador não suporta vídeo HTML5.
+                </video>
+            </div>
+
+            </div>
+        </div>
+
+        <!-- Textos (coluna 2) -->
+        <div class="w-full md:w-1/2">
+            <h3 class="text-2xl font-bold mb-4 text-gray-800">Chaveiro Willian Mix</h3>
+            <p class="text-gray-600 mb-4">Há anos oferecendo serviços de chaveiro de qualidade em Taguatinga e região. Nossa equipe é especializada em diversos tipos de serviços relacionados a chaves, desde cópias simples até soluções mais complexas como chaves codificadas para veículos.</p>
+            <p class="text-gray-600 mb-4">Priorizamos o atendimento rápido e eficiente, com profissionais qualificados e equipamentos modernos para garantir a satisfação de nossos clientes.</p>
+            
+            <div class="flex items-center text-gray-600 mb-2">
+            <i class="fas fa-check-circle text-[#00ff88] mr-2"></i>
+            <span>Atendimento 24 horas</span>
+            </div>
+            <div class="flex items-center text-gray-600 mb-2">
+            <i class="fas fa-check-circle text-[#00ff88] mr-2"></i>
+            <span>Profissionais qualificados</span>
+            </div>
+            <div class="flex items-center text-gray-600">
+            <i class="fas fa-check-circle text-[#00ff88] mr-2"></i>
+            <span>Equipamentos modernos</span>
+            </div>
+
+            <br>
+
+            <!-- Redes Sociais -->
+            <div class="flex items-center space-x-6 mt-4">
+            
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/chaveirowillianmix/" target="_blank" class="flex flex-col items-center text-pink-500 hover:text-pink-600 text-2xl transition">
+                    <i class="fab fa-instagram"></i>
+                    <span class="text-sm mt-1">Instagram</span>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/tiktokstudio/content" target="_blank" class="flex flex-col items-center text-black hover:text-gray-800 text-2xl transition">
+                    <i class="fab fa-tiktok"></i>
+                    <span class="text-sm mt-1">TikTok</span>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/willian.batistaoliveira.5/?locale=pt_BR" target="_blank" class="flex flex-col items-center text-blue-600 hover:text-blue-700 text-2xl transition">
+                    <i class="fab fa-facebook"></i>
+                    <span class="text-sm mt-1">Facebook</span>
+                </a>
+
+            </div>
+
+        </div>
+
+        </div>
+    </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Entre em Contato</h2>
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="md:w-1/2">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Informações de Contato</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-phone-alt text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Telefone</h4>
+                                    <a href="tel:61986221356" class="text-gray-600 hover:text-green-500 transition">(61) 98622-1356</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">E-mail</h4>
+                                    <a href="mailto:willianb.o.1993@gmail.com" class="text-gray-600 hover:text-green-500 transition">willianb.o.1993@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Endereço</h4>
+                                    <p class="text-gray-600">Taguatinga Norte - DF, QNB 4 Quiosque</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-clock text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Horário de Funcionamento</h4>
+                                    <p class="text-gray-600">24 horas por dia, 7 dias por semana</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Nos Encontre em: QNB 04, Lote 40</h3>
+                        <p class="text-lg font-medium text-green-700 bg-green-100 border-l-4 border-green-500 pl-4 pr-2 py-2 rounded-md mb-4">
+                            Também atendemos a domicílio com agilidade e segurança!
+                        </p>
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe 
+                            src="https://www.google.com/maps?q=-15.82949,-48.05990&z=17&output=embed" 
+                            width="600" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Mande uma Mensagem</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-1">Nome</label>
+                                <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-1">E-mail</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-1">Telefone</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-1">Mensagem</label>
+                                <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500"></textarea>
+                            </div>
+                            <button type="submit" class="bg-[#FFD700] hover:bg-yellow-700 text-black font-bold py-2 px-6 rounded-full transition">
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                    <br>
+                    <div class="flex flex-col md:flex-row justify-center gap-4">
+                        <a href="https://wa.me/5561986221356" class="whatsapp-btn bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full inline-flex items-center justify-center transition">
+                            <i class="fab fa-whatsapp text-2xl mr-2"></i> Chamar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-key text-2xl text-green-500"></i>
+                        <h2 class="text-xl font-bold">Chaveiro Willian Mix</h2>
+                    </div>
+                    <p class="text-gray-400 mt-2">Soluções em chaveiro 24 horas em Taguatinga e região</p>
+                </div>
+                
+                <div class="flex space-x-4">
+                    <a href="mailto:willianb.o.1993@gmail.com" class="text-gray-400 hover:text-yellow-400 transition">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </a>
+                    <a href="https://wa.me/5561986221356" class="text-gray-400 hover:text-green-400 transition">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                    </a>
+                    <a href="tel:61986221356" class="text-gray-400 hover:text-yellow-400 transition">
+                        <i class="fas fa-phone-alt text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400">
+                <p>&copy; 2023 Chaveiro Willian Mix. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/5561986221356" class="whatsapp-btn bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-3 rounded-full inline-flex items-center justify-center transition shadow-lg">
+            <i class="fab fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const formObject = Object.fromEntries(formData.entries());
+            
+            // Enviar e-mail usando o mailto: com os dados do formulário
+            const subject = `Mensagem do site Chaveiro Willian Mix - ${formObject.name}`;
+            const body = `Nome: ${formObject.name}%0AEmail: ${formObject.email}%0ATelefone: ${formObject.phone}%0AMensagem: ${formObject.message}`;
+            
+            window.location.href = `mailto:willianb.o.1993@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            
+            // Reset form
+            this.reset();
+            
+            // Show success message
+            alert('Mensagem enviada com sucesso! Você será redirecionado para seu cliente de e-mail.');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
